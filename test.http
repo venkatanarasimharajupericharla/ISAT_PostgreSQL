@@ -1,0 +1,30 @@
+###
+GET http://localhost:4004/odata/v4/isat/Gamify_Role
+
+###
+POST http://localhost:4004/odata/v4/isat/Tasklists
+Content-Type: application/json
+
+{
+  "Description": "Prepare weekly report",
+  "AssignedTo": "Anil",
+  "Tags": "Reporting",
+  "Priority": "High",
+  "Status": "In Progress",
+  "Duration": "2 days",
+  "StartDate": "2025-10-17T09:00:00Z",
+  "EndDate": "2025-10-18T18:00:00Z",
+  "ParentID": null,
+  "HierarchyLevel": 1,
+  "DrillState": "expanded"
+}
+
+###
+POST http://localhost:4004/odata/v4/isat/Gamify_Role
+Content-Type: application/json
+
+{
+    "roleid": "R002",
+    "rolename": "Admin",
+    "description": "Administrator with full access"
+}
